@@ -273,19 +273,19 @@ blueprint:
       input:
         button_1_short_custom:
           name: Button 1 (Short Release)
-          description: Action to run on a release of Button 3 after a short press
+          description: Action to run on a release of Button 1 after a short press
           default: []
           selector:
             action: {}
         button_1_long_custom:
           name: Button 1 (Long Release)
-          description: Action to run when Button 3 is released after a long press
+          description: Action to run when Button 1 is released after a long press
           default: []
           selector:
             action: {}
         button_1_double_custom:
-          name: Button 3 (Double Press)
-          description: Action to run when Button 3 is pressed twice
+          name: Button 1 (Double Press)
+          description: Action to run when Button 1 is pressed twice
           default: []
           selector:
             action: {}
@@ -529,19 +529,19 @@ blueprint:
       input:
         button_2_short_custom:
           name: Button 2 (Short Release)
-          description: Action to run when Button 3 is released after a short press
+          description: Action to run when Button 2 is released after a short press
           default: []
           selector:
             action: {}
         button_2_long_custom:
           name: Button 2 (Long Release)
           default: []
-          description: Action to run when Button 3 is released after a long press
+          description: Action to run when Button 2 is released after a long press
           selector:
             action: {}
         button_2_double_custom:
-          name: Button 3 (Double Press)
-          description: Action to run when Button 3 is pressed twice
+          name: Button 2 (Double Press)
+          description: Action to run when Button 2 is pressed twice
           default: []
           selector:
             action: {}
@@ -1042,19 +1042,19 @@ blueprint:
       input:
         button_4_short_custom:
           name: Button 4 (Short Release)
-          description: Action to run on a release of Button 3 after a short press
+          description: Action to run on a release of Button 4 after a short press
           default: []
           selector:
             action: {}
         button_4_long_custom:
           name: Button 4 (Long Release)
-          description: Action to run when Button 3 is released after a long press
+          description: Action to run when Button 4 is released after a long press
           default: []
           selector:
             action: {}
         button_4_double_custom:
-          name: Button 3 (Double Press)
-          description: Action to run when Button 3 is pressed twice
+          name: Button 4 (Double Press)
+          description: Action to run when Button 4 is pressed twice
           default: []
           selector:
             action: {}
@@ -1167,7 +1167,7 @@ variables:
       button_1: !input button_1_double_custom
       button_2: !input button_2_double_custom
       button_3: !input button_3_double_custom
-      button_4: !input button_3_double_custom
+      button_4: !input button_4_double_custom
     brightness_step_up:
       small:
         button_1: !input clockwise_rotation_small_1
@@ -1463,4 +1463,5 @@ action:
           data:
             brightness_step_pct: '{{ step_percentage }}'
             transition: 1
+
 
